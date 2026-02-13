@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KodNest Premium Build System</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Top Bar -->
+        <header class="top-bar">
+            <div class="project-name">KodNest Premium</div>
+
+            <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav-menu">
+                <a href="#/dashboard" class="nav-link">Dashboard</a>
+                <a href="#/saved" class="nav-link">Saved</a>
+                <a href="#/digest" class="nav-link">Digest</a>
+                <a href="#/settings" class="nav-link">Settings</a>
+                <a href="#/proof" class="nav-link">Proof</a>
+            </nav>
+        </header>
+
+        <!-- Main Content Area -->
+        <main class="main-content" id="app-content">
+            <!-- Content injected by router.js -->
+        </main>
+    </div>
+    <div id="modal-container"></div>
+    <div id="toast-container" class="toast-container"></div>
+    <script type="module" src="router.js"></script>
+</body>
+
+</html>
